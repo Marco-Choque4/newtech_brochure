@@ -1,0 +1,73 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+    color: white;
+    padding: 20px;
+}
+
+.logo {
+    width: 180px;
+    margin-right: 20px;
+}
+
+.texto-header h1 {
+    margin: 0;
+}
+
+.texto-header p {
+    margin: 0;
+}
+
+.hero {
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.productos {
+    padding: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.card {
+    background: #eee;
+    padding: 20px;
+    text-align: center;
+}
+
+.servicios {
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.contacto {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
